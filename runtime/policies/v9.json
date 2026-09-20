@@ -1,0 +1,80 @@
+{
+  "version": "v9",
+  "parent_version": "v7",
+  "status": "promoted",
+  "change_type": "tool_policy",
+  "change_summary": "Contradiction-first evidence and configuration-activation verification",
+  "patch": {
+    "runtime_policy": "contradiction_first",
+    "primary_patch": {
+      "patch_id": "tool-lit_audit_conflict-v1",
+      "task_bucket": "lit_audit_conflict",
+      "operation": "insert_step",
+      "step": "search_contradictory_evidence",
+      "before": "verify_exact_passage",
+      "parameters": {},
+      "reason": "Training failures show a repeatable missing verification step",
+      "source_failure_ids": [
+        "failure_d921842396aa48ec951e26515591c25f",
+        "failure_8bda3a5eaef942b789780b937db962ec",
+        "failure_83a7ec56b9e3474fa644ca845d5fb413",
+        "failure_9863b7b7be9d48489daaac37a040b247",
+        "failure_983b5532292e41db9e4eab1bbb04adf0",
+        "failure_6fdc3da29a714b40a9a7ed6ca188ed23",
+        "failure_303aa672d7d54517a87f432b174cc990",
+        "failure_34f76e0b5fb74257a2597a50a02fbed0",
+        "failure_1530ce2e0c524565894e8c4087d62399",
+        "failure_0fc76fc3279a40258ca4bc0202fc50f8",
+        "failure_5391a6767bda4646be599a75a2e0e426",
+        "failure_fdc2c42c8085435cb9c27af022651055"
+      ]
+    },
+    "workflow": [
+      "normalize_claim",
+      "search_supporting_evidence",
+      "search_contradictory_evidence",
+      "verify_exact_passage",
+      "synthesize_claim"
+    ]
+  },
+  "source_failure_ids": [
+    "failure_d921842396aa48ec951e26515591c25f",
+    "failure_8bda3a5eaef942b789780b937db962ec",
+    "failure_83a7ec56b9e3474fa644ca845d5fb413",
+    "failure_9863b7b7be9d48489daaac37a040b247",
+    "failure_983b5532292e41db9e4eab1bbb04adf0",
+    "failure_6fdc3da29a714b40a9a7ed6ca188ed23",
+    "failure_303aa672d7d54517a87f432b174cc990",
+    "failure_34f76e0b5fb74257a2597a50a02fbed0",
+    "failure_1530ce2e0c524565894e8c4087d62399",
+    "failure_0fc76fc3279a40258ca4bc0202fc50f8",
+    "failure_5391a6767bda4646be599a75a2e0e426",
+    "failure_fdc2c42c8085435cb9c27af022651055"
+  ],
+  "dev_metrics": {
+    "baseline_score": 0.8137037037037037,
+    "candidate_score": 0.99,
+    "gate_passed": 1.0
+  },
+  "validation_metrics": {
+    "baseline_score": 0.8137037037037037,
+    "candidate_score": 0.99
+  },
+  "gate": {
+    "passed": true,
+    "reasons": [
+      "PASS: primary_score_delta >= 0.03",
+      "PASS: severe_error_rate_not_increased",
+      "PASS: cost_ratio <= 1.25",
+      "PASS: latency_ratio <= 1.35",
+      "PASS: non_degradation_rate >= 0.6"
+    ],
+    "primary_score_delta": 0.1762962962962963,
+    "severe_error_delta": -9.0,
+    "cost_ratio": 1.03030303030303,
+    "latency_ratio": 1.1462829992188404,
+    "non_degradation_rate": 1.0
+  },
+  "created_at": "2026-09-13T09:57:02.446408Z",
+  "published_at": "2026-09-13T09:57:09.378449Z"
+}

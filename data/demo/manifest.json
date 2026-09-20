@@ -1,0 +1,14 @@
+{
+  "case_count": 3,
+  "files": {
+    "exp_case.json": "b6d95cd90a154bc31e3f238b888f872eb27bb8132ed1bf94a5e5d561ed2a0749",
+    "experiment/config.yaml": "f70f3cccdd02f75c1f3269803a01481741a1bd1512b7fde9ab459ee52958533a",
+    "experiment/experiment_manifest.json": "c2fab6fe4db20ce9f70da5acc95e45f9e88775cd321c5b79dd456458d6643185",
+    "experiment/metrics.csv": "6f207ade5fb172c93d1e985a9a601ab238ef8b7c808c5ec4c54bd6de10484636",
+    "experiment/run.log": "285e3938effb1043afae8ce29bb625668371456ec6d99531c862b4a27c2c1be4",
+    "idea_case.json": "1215755b65d94bc418c9d66479e4ccf46cb5737f360d0bd28b5164a5f2caadda",
+    "lit_case.json": "8da6404eab68b97b135a086125f087e9199326da279ffc4cb90ec205d7e67516"
+  },
+  "fixture_type": "teaching_synthetic",
+  "schema_version": "1.0"
+}

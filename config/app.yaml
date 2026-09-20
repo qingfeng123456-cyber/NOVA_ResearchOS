@@ -1,0 +1,10 @@
+app:
+  name: NOVA ResearchOS
+  version: 0.1.0
+  default_mode: fixture
+  max_revision_loops: 2
+  concurrency: 4
+storage:
+  sqlite: runtime/db/nova.db
+  artifacts: runtime/runs
+

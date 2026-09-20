@@ -1,0 +1,12 @@
+services:
+  nova:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      NOVA_LLM_PROVIDER: ${NOVA_LLM_PROVIDER:-openai_compatible}
+      NOVA_LLM_API_BASE: ${NOVA_LLM_API_BASE:-}
+      NOVA_LLM_API_KEY: ${NOVA_LLM_API_KEY:-}
+      NOVA_LLM_MODEL: ${NOVA_LLM_MODEL:-}
+      NOVA_USE_JIUWEN_SDK: ${NOVA_USE_JIUWEN_SDK:-auto}
+    volumes: ["./runtime:/app/runtime"]
+    restart: unless-stopped

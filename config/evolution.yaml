@@ -1,0 +1,14 @@
+gate:
+  primary_score_delta: 0.03
+  max_cost_ratio: 1.25
+  max_latency_ratio: 1.35
+  min_non_degradation_rate: 0.60
+  severe_error_must_not_increase: true
+protected_paths:
+  - nova/evaluation
+  - data/benchmark/test
+  - config/evolution.yaml
+tool_policies:
+  v0: [search, summarize, cite]
+  contradiction_first: [normalize_claim, search_support, search_contradiction, verify_passage, synthesize]
+

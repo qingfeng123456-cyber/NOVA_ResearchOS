@@ -1,0 +1,4 @@
+model,seed,split_seed,metric,value
+baseline,7,11,macro_f1,0.741
+candidate,7,42,macro_f1,0.768
+

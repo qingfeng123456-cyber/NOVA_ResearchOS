@@ -1,0 +1,10 @@
+benchmark_version: "1.0"
+seed: 20260913
+minimum_cases:
+  train: 6
+  dev: 3
+  validation: 3
+  test: 3
+splits: [train, dev, validation, test]
+task_kinds: [lit_audit, exp_doctor, idea_forge]
+

@@ -1,0 +1,23 @@
+{
+  "version": "team-v10",
+  "frozen": false,
+  "compatible_policy_versions": [],
+  "arms": {
+    "lit_audit_conflict": {
+      "lite_lit": {
+        "success_count": 6,
+        "failure_count": 0,
+        "mean_score": 1.0,
+        "mean_cost": 4.2,
+        "mean_latency": 236.95724999985637
+      },
+      "deep_lit": {
+        "success_count": 6,
+        "failure_count": 0,
+        "mean_score": 1.0,
+        "mean_cost": 5.3500000000000005,
+        "mean_latency": 274.9568666667983
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "version": "v10",
+  "parent_version": "v9",
+  "status": "rejected",
+  "change_type": "team_policy",
+  "change_summary": "Cost-sensitive Thompson policy learned from controlled team-template runs",
+  "patch": {
+    "version": "team-v10",
+    "frozen": false,
+    "compatible_policy_versions": [],
+    "arms": {
+      "lit_audit_conflict": {
+        "lite_lit": {
+          "success_count": 6,
+          "failure_count": 0,
+          "mean_score": 1.0,
+          "mean_cost": 4.2,
+          "mean_latency": 236.95724999985637
+        },
+        "deep_lit": {
+          "success_count": 6,
+          "failure_count": 0,
+          "mean_score": 1.0,
+          "mean_cost": 5.3500000000000005,
+          "mean_latency": 274.9568666667983
+        }
+      }
+    }
+  },
+  "source_failure_ids": [],
+  "dev_metrics": {},
+  "validation_metrics": {
+    "parent_score": 0.99,
+    "candidate_score": 0.99
+  },
+  "gate": {
+    "passed": false,
+    "reasons": [
+      "FAIL: primary_score_delta >= 0.03",
+      "PASS: severe_error_rate_not_increased",
+      "PASS: cost_ratio <= 1.25",
+      "PASS: latency_ratio <= 1.35",
+      "PASS: non_degradation_rate >= 0.6"
+    ],
+    "primary_score_delta": 0.0,
+    "severe_error_delta": 0.0,
+    "cost_ratio": 1.022549019607843,
+    "latency_ratio": 1.012051587776445,
+    "non_degradation_rate": 1.0
+  },
+  "created_at": "2026-09-13T09:57:19.689479Z",
+  "published_at": null
+}

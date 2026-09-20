@@ -1,0 +1,212 @@
+{
+  "experiment_schema": "1.0",
+  "created_at": "2026-09-13T10:01:02.988685+00:00",
+  "benchmark_version": "1.0",
+  "benchmark_seed": 20260913,
+  "split": "test",
+  "split_hash": "6e6632f52786a25129ca21eee3ed579947cb8b22a077327d285671397e9e5455",
+  "policy_version": "v9",
+  "mode": "fixture",
+  "model": "fixture-v1",
+  "repeat": 1,
+  "results": [
+    {
+      "evaluation_id": "eval_dace5d70a85940d09cfc684bb4a27ba3",
+      "run_id": "run_80e542f11f204fe0",
+      "task_kind": "lit_audit",
+      "policy_version": "v9",
+      "split": "test",
+      "primary_score": 1.0,
+      "metrics": {
+        "claim_accuracy": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "contradiction_recall": 1.0,
+        "unsupported_claim_rate": 0.0,
+        "format_validity": 1.0
+      },
+      "severe_error_count": 0,
+      "cost_units": 4.2,
+      "latency_ms": 120.69630000041798,
+      "evaluator_version": "1.0",
+      "case_id": "test_lit_audit_001"
+    },
+    {
+      "evaluation_id": "eval_108e5326e5ba498ca190733f3f92e995",
+      "run_id": "run_3eee3bea20d944dd",
+      "task_kind": "lit_audit",
+      "policy_version": "v9",
+      "split": "test",
+      "primary_score": 1.0,
+      "metrics": {
+        "claim_accuracy": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "contradiction_recall": 1.0,
+        "unsupported_claim_rate": 0.0,
+        "format_validity": 1.0
+      },
+      "severe_error_count": 0,
+      "cost_units": 4.2,
+      "latency_ms": 120.05890000000363,
+      "evaluator_version": "1.0",
+      "case_id": "test_lit_audit_002"
+    },
+    {
+      "evaluation_id": "eval_a7c468c6298d493497bf3673684eeb14",
+      "run_id": "run_b678ac85e9b94d69",
+      "task_kind": "lit_audit",
+      "policy_version": "v9",
+      "split": "test",
+      "primary_score": 1.0,
+      "metrics": {
+        "claim_accuracy": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "contradiction_recall": 1.0,
+        "unsupported_claim_rate": 0.0,
+        "format_validity": 1.0
+      },
+      "severe_error_count": 0,
+      "cost_units": 4.1,
+      "latency_ms": 443.9803999994183,
+      "evaluator_version": "1.0",
+      "case_id": "test_lit_audit_003"
+    },
+    {
+      "evaluation_id": "eval_28a27d16e4ca493a9c11dd19fed533ec",
+      "run_id": "run_a3ec05b944c54bd7",
+      "task_kind": "exp_doctor",
+      "policy_version": "v9",
+      "split": "test",
+      "primary_score": 1.0,
+      "metrics": {
+        "issue_micro_f1": 1.0,
+        "severe_issue_recall": 1.0,
+        "numeric_accuracy": 1.0,
+        "rerun_plan_constraint_pass": 1.0,
+        "false_alarm_rate": 0.0
+      },
+      "severe_error_count": 0,
+      "cost_units": 5.15,
+      "latency_ms": 129.3227999994997,
+      "evaluator_version": "1.0",
+      "case_id": "test_exp_doctor_001"
+    },
+    {
+      "evaluation_id": "eval_96978a6a3afc4539a0d2acf8129eafba",
+      "run_id": "run_781fc0229b884566",
+      "task_kind": "exp_doctor",
+      "policy_version": "v9",
+      "split": "test",
+      "primary_score": 1.0,
+      "metrics": {
+        "issue_micro_f1": 1.0,
+        "severe_issue_recall": 1.0,
+        "numeric_accuracy": 1.0,
+        "rerun_plan_constraint_pass": 1.0,
+        "false_alarm_rate": 0.0
+      },
+      "severe_error_count": 0,
+      "cost_units": 5.15,
+      "latency_ms": 138.20080000004964,
+      "evaluator_version": "1.0",
+      "case_id": "test_exp_doctor_002"
+    },
+    {
+      "evaluation_id": "eval_0b5dca76b5e14b28acb0983d8088a5c7",
+      "run_id": "run_90541a437f524256",
+      "task_kind": "exp_doctor",
+      "policy_version": "v9",
+      "split": "test",
+      "primary_score": 1.0,
+      "metrics": {
+        "issue_micro_f1": 1.0,
+        "severe_issue_recall": 1.0,
+        "numeric_accuracy": 1.0,
+        "rerun_plan_constraint_pass": 1.0,
+        "false_alarm_rate": 0.0
+      },
+      "severe_error_count": 0,
+      "cost_units": 5.15,
+      "latency_ms": 132.28630000048724,
+      "evaluator_version": "1.0",
+      "case_id": "test_exp_doctor_003"
+    },
+    {
+      "evaluation_id": "eval_5957963e9f6b4c45bc0d2117c1659ba4",
+      "run_id": "run_16b0c66d4c47485a",
+      "task_kind": "idea_forge",
+      "policy_version": "v9",
+      "split": "test",
+      "primary_score": 0.9700000000000001,
+      "metrics": {
+        "constraint_pass": 1.0,
+        "prior_work_grounding": 1.0,
+        "falsifiability": 1.0,
+        "experiment_completeness": 1.0,
+        "novelty_risk_awareness": 1.0,
+        "judge_score": 0.82
+      },
+      "severe_error_count": 0,
+      "cost_units": 7.65,
+      "latency_ms": 193.6547999994218,
+      "evaluator_version": "1.0",
+      "case_id": "test_idea_forge_001"
+    },
+    {
+      "evaluation_id": "eval_a06cd2806fac4b339ce4eb489c9c5cb1",
+      "run_id": "run_620c512f185b4c77",
+      "task_kind": "idea_forge",
+      "policy_version": "v9",
+      "split": "test",
+      "primary_score": 0.9700000000000001,
+      "metrics": {
+        "constraint_pass": 1.0,
+        "prior_work_grounding": 1.0,
+        "falsifiability": 1.0,
+        "experiment_completeness": 1.0,
+        "novelty_risk_awareness": 1.0,
+        "judge_score": 0.82
+      },
+      "severe_error_count": 0,
+      "cost_units": 7.65,
+      "latency_ms": 174.0356000009342,
+      "evaluator_version": "1.0",
+      "case_id": "test_idea_forge_002"
+    },
+    {
+      "evaluation_id": "eval_d0e84cd914294dd18f2b579b94185148",
+      "run_id": "run_ce907cae92c943e6",
+      "task_kind": "idea_forge",
+      "policy_version": "v9",
+      "split": "test",
+      "primary_score": 0.9700000000000001,
+      "metrics": {
+        "constraint_pass": 1.0,
+        "prior_work_grounding": 1.0,
+        "falsifiability": 1.0,
+        "experiment_completeness": 1.0,
+        "novelty_risk_awareness": 1.0,
+        "judge_score": 0.82
+      },
+      "severe_error_count": 0,
+      "cost_units": 7.65,
+      "latency_ms": 177.83649999910267,
+      "evaluator_version": "1.0",
+      "case_id": "test_idea_forge_003"
+    }
+  ],
+  "summary": {
+    "cases": 9,
+    "primary_score": 0.99,
+    "severe_errors": 0,
+    "cost_units": 50.89999999999999,
+    "latency_ms": 1630.0723999993352,
+    "score_by_task": {
+      "exp_doctor": 1.0,
+      "idea_forge": 0.9700000000000001,
+      "lit_audit": 1.0
+    }
+  }
+}

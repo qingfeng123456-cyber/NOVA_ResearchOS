@@ -1,0 +1,34 @@
+{
+  "skill_id": "contradiction_first_literature_review",
+  "version": 1,
+  "scope": "lit_audit_conflict",
+  "triggers": [
+    "multiple sources address the same scoped claim",
+    "conflicting metric or population"
+  ],
+  "steps": [
+    "normalize claim scope",
+    "retrieve supporting evidence",
+    "retrieve contradictory evidence",
+    "verify exact passages",
+    "compare dataset, population and metric",
+    "assign qualified confidence"
+  ],
+  "anti_patterns": [
+    "majority vote by paper count",
+    "abstract wording as causal proof"
+  ],
+  "source_run_ids": [
+    "run_2a2a56de338d4bf2",
+    "run_2bbc0408a001403c",
+    "run_3ed41d8a9d844472",
+    "run_671c987d58f5446c",
+    "run_a931813b7b0e4ed6",
+    "run_f5eefaf76ace4820"
+  ],
+  "validation_history": {
+    "pass_rate": 1.0,
+    "mean_score": 0.99
+  },
+  "status": "promoted"
+}

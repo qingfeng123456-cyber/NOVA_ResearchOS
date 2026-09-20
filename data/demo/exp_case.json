@@ -1,0 +1,13 @@
+{
+  "case_id": "demo_exp_001",
+  "objective": "Diagnose the supplied experiment bundle for leakage, unfair comparison, metric mismatch, seed bias and ineffective ablation.",
+  "task_kind": "exp_doctor",
+  "constraints": {},
+  "materials": {
+    "gold": {
+      "issue_codes": ["split_inconsistency", "test_leakage", "insufficient_seeds", "metric_mismatch", "ablation_no_effect"],
+      "severe_issue_codes": ["split_inconsistency", "test_leakage", "insufficient_seeds", "metric_mismatch", "ablation_no_effect"]
+    }
+  }
+}
+

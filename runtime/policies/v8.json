@@ -1,0 +1,54 @@
+{
+  "version": "v8",
+  "parent_version": "v7",
+  "status": "rejected",
+  "change_type": "prompt",
+  "change_summary": "Prompt-only novelty/citation wording candidate",
+  "patch": {
+    "patch_id": "prompt-proposal-completeness-v1",
+    "target": "prompts/experiment_architect.md",
+    "operation": "insert_rule",
+    "anchor": "# Experiment Architect",
+    "content": "Reject incomplete proposals: evidence, novelty risk, falsification, minimal experiment, expected observation and failure condition are mandatory.",
+    "reason": "Training cases repeatedly produced incomplete research proposals",
+    "source_failure_ids": [
+      "failure_9e4c3319ae574f1ba00a0146fdf25870",
+      "failure_e425e45c52aa40d9855f187fd3b43d1e",
+      "failure_6ae8ed41e13f4414b30f68e8f92db788",
+      "failure_ba688800c633494f82617e068ba1c1dd",
+      "failure_3a09c40df2764779b4b46d82fce3cdfa",
+      "failure_a2eb12a5934f4774855930337fbc4601"
+    ],
+    "dry_run_changed": true
+  },
+  "source_failure_ids": [
+    "failure_9e4c3319ae574f1ba00a0146fdf25870",
+    "failure_e425e45c52aa40d9855f187fd3b43d1e",
+    "failure_6ae8ed41e13f4414b30f68e8f92db788",
+    "failure_ba688800c633494f82617e068ba1c1dd",
+    "failure_3a09c40df2764779b4b46d82fce3cdfa",
+    "failure_a2eb12a5934f4774855930337fbc4601"
+  ],
+  "dev_metrics": {
+    "baseline_score": 0.8137037037037037,
+    "candidate_score": 0.8137037037037037
+  },
+  "validation_metrics": {},
+  "gate": {
+    "passed": false,
+    "reasons": [
+      "FAIL: primary_score_delta >= 0.03",
+      "PASS: severe_error_rate_not_increased",
+      "PASS: cost_ratio <= 1.25",
+      "PASS: latency_ratio <= 1.35",
+      "PASS: non_degradation_rate >= 0.6"
+    ],
+    "primary_score_delta": 0.0,
+    "severe_error_delta": 0.0,
+    "cost_ratio": 1.0,
+    "latency_ratio": 1.0552319447411305,
+    "non_degradation_rate": 1.0
+  },
+  "created_at": "2026-09-13T09:56:55.022085Z",
+  "published_at": null
+}

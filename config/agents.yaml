@@ -1,0 +1,11 @@
+roles:
+  director: prompts/research_director.md
+  literature_scout: prompts/literature_scout.md
+  hypothesis: prompts/hypothesis.md
+  experiment_architect: prompts/experiment_architect.md
+  data_analyst: prompts/data_analyst.md
+  reviewer: prompts/reviewer.md
+  evidence_auditor: prompts/evidence_auditor.md
+  synthesis: prompts/synthesis.md
+  evolution_agent: prompts/evolution_agent.md
+

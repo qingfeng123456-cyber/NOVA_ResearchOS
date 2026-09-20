@@ -1,0 +1,141 @@
+{
+  "experiment_protocol": "S0-S4 plus controlled ablations",
+  "split": "test",
+  "split_hash": "6e6632f52786a25129ca21eee3ed579947cb8b22a077327d285671397e9e5455",
+  "benchmark_seed": 20260913,
+  "mode": "fixture",
+  "model": "fixture-v1",
+  "production_policy": "v9",
+  "groups": {
+    "S0_single_agent": {
+      "description": "One Agent identity; no independent critic and no evolution.",
+      "cases": 9,
+      "primary_score": 0.8655555555555555,
+      "severe_errors": 7,
+      "cost_units": 43.650000000000006,
+      "latency_ms": 1212.6189000009617,
+      "score_by_task": {
+        "exp_doctor": 0.9377777777777778,
+        "idea_forge": 0.8588888888888889,
+        "lit_audit": 0.7999999999999999
+      }
+    },
+    "S1_fixed_four": {
+      "description": "Fixed four-Agent team; no evolution.",
+      "cases": 9,
+      "primary_score": 0.8655555555555555,
+      "severe_errors": 7,
+      "cost_units": 47.7,
+      "latency_ms": 1329.8672000000806,
+      "score_by_task": {
+        "exp_doctor": 0.9377777777777778,
+        "idea_forge": 0.8588888888888889,
+        "lit_audit": 0.7999999999999999
+      }
+    },
+    "S2_dynamic_no_evolution": {
+      "description": "Rule-selected dynamic team; baseline workflow.",
+      "cases": 9,
+      "primary_score": 0.8655555555555555,
+      "severe_errors": 7,
+      "cost_units": 49.50000000000001,
+      "latency_ms": 1318.0048999984137,
+      "score_by_task": {
+        "exp_doctor": 0.9377777777777778,
+        "idea_forge": 0.8588888888888889,
+        "lit_audit": 0.7999999999999999
+      }
+    },
+    "S3_dynamic_policy_evolution": {
+      "description": "Prompt/tool behavior enabled; team and Skill memory disabled.",
+      "cases": 9,
+      "primary_score": 0.99,
+      "severe_errors": 0,
+      "cost_units": 50.89999999999999,
+      "latency_ms": 1630.0723999993352,
+      "score_by_task": {
+        "exp_doctor": 1.0,
+        "idea_forge": 0.9700000000000001,
+        "lit_audit": 1.0
+      }
+    },
+    "S4_full_nova": {
+      "description": "Validated production stack; promoted Skill loaded and rejected team candidates excluded.",
+      "cases": 9,
+      "primary_score": 0.99,
+      "severe_errors": 0,
+      "cost_units": 50.89999999999999,
+      "latency_ms": 1522.9867000016384,
+      "score_by_task": {
+        "exp_doctor": 1.0,
+        "idea_forge": 0.9700000000000001,
+        "lit_audit": 1.0
+      }
+    },
+    "without_evidence_auditor": {
+      "description": "Independent audit DAG node skipped; deterministic specialists remain.",
+      "cases": 9,
+      "primary_score": 0.99,
+      "severe_errors": 0,
+      "cost_units": 41.9,
+      "latency_ms": 1419.6718000002875,
+      "score_by_task": {
+        "exp_doctor": 1.0,
+        "idea_forge": 0.9700000000000001,
+        "lit_audit": 1.0
+      }
+    },
+    "without_contradiction_search": {
+      "description": "Contradiction-first tool ordering removed.",
+      "cases": 9,
+      "primary_score": 0.8655555555555555,
+      "severe_errors": 7,
+      "cost_units": 49.50000000000001,
+      "latency_ms": 1407.0117000010214,
+      "score_by_task": {
+        "exp_doctor": 0.9377777777777778,
+        "idea_forge": 0.8588888888888889,
+        "lit_audit": 0.7999999999999999
+      }
+    },
+    "without_dynamic_team": {
+      "description": "One fixed four-role topology for all task kinds.",
+      "cases": 9,
+      "primary_score": 0.99,
+      "severe_errors": 0,
+      "cost_units": 49.10000000000001,
+      "latency_ms": 1345.2834999989136,
+      "score_by_task": {
+        "exp_doctor": 1.0,
+        "idea_forge": 0.9700000000000001,
+        "lit_audit": 1.0
+      }
+    },
+    "without_prompt_tool_evolution": {
+      "description": "Frozen baseline prompts and tool order.",
+      "cases": 9,
+      "primary_score": 0.8655555555555555,
+      "severe_errors": 7,
+      "cost_units": 49.50000000000001,
+      "latency_ms": 1399.1105999994033,
+      "score_by_task": {
+        "exp_doctor": 0.9377777777777778,
+        "idea_forge": 0.8588888888888889,
+        "lit_audit": 0.7999999999999999
+      }
+    },
+    "without_skill_team_memory": {
+      "description": "Evolved workflow retained; learned team/skill loading disabled.",
+      "cases": 9,
+      "primary_score": 0.99,
+      "severe_errors": 0,
+      "cost_units": 50.89999999999999,
+      "latency_ms": 1343.1832999976905,
+      "score_by_task": {
+        "exp_doctor": 1.0,
+        "idea_forge": 0.9700000000000001,
+        "lit_audit": 1.0
+      }
+    }
+  }
+}

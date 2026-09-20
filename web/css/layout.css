@@ -1,0 +1,28 @@
+.grid-noise { position: fixed; inset: 0; pointer-events: none; opacity: .34; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 42px 42px; mask-image: linear-gradient(to bottom, black, transparent 76%); }
+.topbar { height: 78px; padding: 0 26px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); background: rgba(7, 10, 18, .78); backdrop-filter: blur(20px); position: sticky; top: 0; z-index: 20; }
+.brand { display: flex; align-items: center; gap: 12px; letter-spacing: .03em; }
+.brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid var(--line-hot); border-radius: 12px; color: var(--cyan); font-weight: 800; box-shadow: inset 0 0 20px rgba(85, 216, 255, .16), 0 0 24px rgba(85, 216, 255, .12); }
+.brand small { display: block; color: var(--muted); margin-top: 2px; font-size: 11px; }
+.status-strip { display: flex; align-items: center; gap: 12px; color: var(--muted); font: 11px ui-monospace, monospace; letter-spacing: .08em; }
+.mission-grid { padding: 18px; display: grid; grid-template-columns: 280px minmax(520px, 1fr) 380px; gap: 14px; position: relative; }
+.center-stack, .right-stack { display: grid; gap: 14px; align-content: start; }
+.center-stack { grid-template-rows: 340px auto; }
+.right-stack { grid-template-rows: auto 390px 270px; }
+.lower-grid { padding: 0 18px 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; position: relative; }
+.panel { background: linear-gradient(145deg, rgba(18, 27, 48, .9), rgba(9, 14, 27, .9)); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.brief-panel { padding: 22px; }
+.team-panel, .galaxy-panel, .metrics-panel, .console-panel, .dag-panel, .evolution-panel, .report-panel { padding: 18px; }
+.team-panel, .console-panel { display: flex; flex-direction: column; min-height: 0; }
+.team-panel svg { flex: 1 1 auto; min-height: 0; height: 220px; }
+.panel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+footer { color: #53617d; text-align: center; padding: 8px 20px 26px; font: 10px ui-monospace, monospace; letter-spacing: .16em; }
+/* Preserve the three-column mission-control layout while desktop browser zoom narrows the viewport. */
+@media (min-width: 761px) { body { min-width: 1244px; } }
+.page-horizontal-scroll { position: fixed; inset: auto 0 0; z-index: 50; height: 21px; overflow-x: scroll; overflow-y: hidden; background: #0b1323; border-top: 1px solid var(--line-hot); scrollbar-color: var(--cyan) #17243b; scrollbar-width: auto; }
+.page-horizontal-scroll[hidden] { display: none; }
+.page-horizontal-scroll::-webkit-scrollbar { height: 16px; }
+.page-horizontal-scroll::-webkit-scrollbar-track { background: #17243b; }
+.page-horizontal-scroll::-webkit-scrollbar-thumb { background: var(--cyan); border: 3px solid #17243b; border-radius: 10px; }
+.page-horizontal-scroll-content { height: 1px; }
+body.has-page-horizontal-scroll { padding-bottom: 21px; }
+@media (max-width: 760px) { .mission-grid, .lower-grid { grid-template-columns: minmax(0, 1fr); } .center-stack, .right-stack, .panel { min-width: 0; } .right-stack { grid-template-columns: minmax(0, 1fr); } .topbar { padding: 0 14px; } .status-strip span:not(.pulse):first-of-type { display: none; } }

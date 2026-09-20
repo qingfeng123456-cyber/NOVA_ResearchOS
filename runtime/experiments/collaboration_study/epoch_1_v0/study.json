@@ -1,0 +1,98 @@
+{
+  "protocol": "failure-conditioned risk review; train -> dev -> independent validation",
+  "mode": "fixture",
+  "parent_version": "v0",
+  "epoch": 1,
+  "train_cases": 6,
+  "train_failure_count": 6,
+  "source_failure_ids": [
+    "failure_13ef6f17778e4732919ccd157465a5e3",
+    "failure_61ad73f18e91481d91916bb3d5c02a36",
+    "failure_6ef98d01d2584e7eb61949fcfaef1246",
+    "failure_ecad49f7ff2647d982a4e32ef418586f",
+    "failure_acea3deac1fc481084dd171f8ce731af",
+    "failure_8cba47dc0d204f8f916f0ff129c7837a"
+  ],
+  "threshold_candidates": [
+    0.4,
+    0.6,
+    0.8
+  ],
+  "status": "REJECT_DEV",
+  "test_accessed": false,
+  "selected_threshold": 0.4,
+  "dev_parent": {
+    "cases": 3,
+    "primary_score": 0.6999999999999998,
+    "severe_errors": 3,
+    "cost_units": 11.700000000000001,
+    "latency_ms": 321.82870000042385,
+    "score_by_task": {
+      "lit_audit": 0.6999999999999998
+    }
+  },
+  "dev_candidate": {
+    "cases": 3,
+    "primary_score": 1.0,
+    "severe_errors": 0,
+    "cost_units": 15.450000000000001,
+    "latency_ms": 445.5167000005531,
+    "score_by_task": {
+      "lit_audit": 1.0
+    }
+  },
+  "dev_gate": {
+    "passed": false,
+    "reasons": [
+      "PASS: primary_score_delta >= 0.03",
+      "PASS: severe_error_rate_not_increased",
+      "FAIL: cost_ratio <= 1.25",
+      "FAIL: latency_ratio <= 1.35",
+      "PASS: non_degradation_rate >= 0.6"
+    ],
+    "primary_score_delta": 0.30000000000000004,
+    "severe_error_delta": -3.0,
+    "cost_ratio": 1.3205128205128205,
+    "latency_ratio": 1.384328681686768,
+    "non_degradation_rate": 1.0
+  },
+  "dev_options": [
+    {
+      "threshold": 0.4,
+      "utility": 0.933974358974359,
+      "cases": 3,
+      "primary_score": 1.0,
+      "severe_errors": 0,
+      "cost_units": 15.450000000000001,
+      "latency_ms": 445.5167000005531,
+      "score_by_task": {
+        "lit_audit": 1.0
+      }
+    },
+    {
+      "threshold": 0.6,
+      "utility": 0.933974358974359,
+      "cases": 3,
+      "primary_score": 1.0,
+      "severe_errors": 0,
+      "cost_units": 15.450000000000001,
+      "latency_ms": 432.50659999966956,
+      "score_by_task": {
+        "lit_audit": 1.0
+      }
+    },
+    {
+      "threshold": 0.8,
+      "utility": 0.933974358974359,
+      "cases": 3,
+      "primary_score": 1.0,
+      "severe_errors": 0,
+      "cost_units": 15.450000000000001,
+      "latency_ms": 423.23440000063783,
+      "score_by_task": {
+        "lit_audit": 1.0
+      }
+    }
+  ],
+  "candidate_version": "v11"
+}

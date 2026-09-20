@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NOVA ResearchOS · 科研智舱</title>
+  <link rel="icon" href="data:,N">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/layout.css?v=20260920-scroll1">
+  <link rel="stylesheet" href="/assets/css/components.css?v=20260920-galaxy5">
+</head>
+<body>
+  <div class="grid-noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">N</span><div><strong>NOVA ResearchOS</strong><small>科研证据与团队进化操作系统</small></div></div>
+    <div class="status-strip"><span class="pulse"></span><span id="system-status">LOCAL · READY</span><span id="production-badge">POLICY —</span></div>
+  </header>
+
+  <main class="mission-grid">
+    <aside class="panel brief-panel">
+      <div class="panel-label">01 · RESEARCH BRIEF</div>
+      <h1>发起科研任务</h1>
+      <label>任务模式<select id="task-kind"><option value="lit">LitAudit · 证据审计</option><option value="experiment">ExpDoctor · 实验诊断</option><option value="idea">IdeaForge · 创新锻造</option></select></label>
+      <label>研究目标<textarea id="objective" rows="7">审计层级信用分配在 Semantic ID 推荐中的证据，并主动寻找反证。</textarea></label>
+      <label>运行策略<select id="policy"><option value="production">Production · 已验证版本</option><option value="v0">Baseline · v0</option></select></label>
+      <label>协作策略<select id="collaboration"><option value="auto">生产策略 · 自动</option><option value="risk">证据风险触发 Reviewer · 研究候选</option><option value="never">最小团队 · 不加 Reviewer</option><option value="always">固定加 Reviewer · 对照</option></select></label>
+      <button id="launch" class="primary">启动内置可复现任务 <span>↗</span></button>
+      <div class="integrity-note"><span>可复现模式</span><p>材料均标注为教学合成卡；节点、连线、消息和指标全部来自后台运行事件。</p></div>
+      <div class="run-meta"><small>RUN ID</small><code id="run-id">尚未启动</code></div>
+    </aside>
+
+    <section class="center-stack">
+      <article class="panel team-panel">
+        <div class="panel-head"><div><span class="panel-label">02 · AGENT TEAM</span><h2>Team Orbit</h2></div><span id="team-template" class="chip">WAITING</span></div>
+        <svg id="team-orbit" viewBox="0 0 900 230" role="img" aria-label="当前 Agent 团队拓扑"></svg>
+        <div id="team-summary" class="team-summary">连线仅表示真实定向消息；团队广播单独计数。</div>
+      </article>
+      <article class="panel galaxy-panel">
+        <div class="panel-head"><div><span class="panel-label">03 · EVIDENCE SYSTEM</span><h2>Evidence Galaxy</h2></div><span class="galaxy-head-note">精确段落 · 可追溯关系</span></div>
+        <div class="galaxy-legend" aria-label="证据图图例">
+          <span><i class="galaxy-key paper"></i>论文</span><span><i class="galaxy-key passage"></i>段落</span><span><i class="galaxy-key claim"></i>结论</span><span><i class="galaxy-key hypothesis"></i>假设</span><span><i class="galaxy-key finding"></i>实验问题</span>
+          <span><i class="galaxy-line-key contains"></i>收录</span><span><i class="galaxy-line-key supports"></i>支持</span><span><i class="galaxy-line-key contradicts"></i>反证</span><span><i class="galaxy-line-key insufficient"></i>证据不足</span><span><i class="galaxy-line-key motivates"></i>启发假设</span><span><i class="galaxy-line-key affects"></i>影响结论</span>
+        </div>
+        <div class="galaxy-workspace">
+          <div class="galaxy-canvas"><svg id="evidence-galaxy" viewBox="0 0 760 440" role="img" aria-label="证据关系图"></svg></div>
+          <div id="evidence-detail" class="detail-drawer galaxy-detail"><span>点击论文、段落、结论或关系线查看完整出处。</span></div>
+        </div>
+        <div id="galaxy-summary" class="galaxy-summary">运行任务后展示可追溯的证据关系。</div>
+      </article>
+    </section>
+
+    <aside class="right-stack">
+      <article class="panel metrics-panel">
+        <div class="panel-label">04 · MISSION METRICS</div>
+        <div class="metric-grid">
+          <div><small>PRIMARY SCORE</small><strong id="metric-score">—</strong></div>
+          <div><small>EVIDENCE TRUST</small><strong id="metric-trust">—</strong></div>
+          <div><small>COST UNITS</small><strong id="metric-cost">—</strong></div>
+          <div><small>LATENCY</small><strong id="metric-latency">—</strong></div>
+        </div>
+      </article>
+      <article class="panel console-panel">
+        <div class="panel-head"><div><span class="panel-label">05 · LIVE TRACE</span><h2>Agent Console</h2></div><span id="trace-status" class="chip">READY</span></div>
+        <div id="event-stream" class="event-stream"><p class="empty">运行事件将在这里逐条出现。</p></div>
+      </article>
+      <article class="panel dag-panel">
+        <div class="panel-label">06 · RESEARCH DAG</div>
+        <svg id="research-dag" viewBox="0 0 520 230" role="img" aria-label="科研任务有向无环图"></svg>
+      </article>
+    </aside>
+  </main>
+
+  <section class="lower-grid">
+    <article class="panel evolution-panel">
+      <div class="panel-head"><div><span class="panel-label">07 · EVOLUTION MEMORY</span><h2>Strategy Version Tree</h2></div><button id="refresh-evolution" class="ghost">刷新版本树</button></div>
+      <svg id="evolution-tree" viewBox="0 0 900 290" role="img" aria-label="策略版本与门禁结果"></svg>
+      <div id="evolution-detail" class="detail-drawer"><span>点击版本查看 patch、validation gate 与发布状态</span></div>
+    </article>
+    <article class="panel report-panel">
+      <div class="panel-head"><div><span class="panel-label">08 · AUDITED OUTPUT</span><h2>Research Report</h2></div><button id="compare" class="ghost">Baseline ↔ Evolved</button></div>
+      <div id="report-view" class="report-view"><p class="empty">最终报告只会使用 verified / qualified 对象。</p></div>
+      <div id="compare-view" class="compare-view"></div>
+    </article>
+  </section>
+
+  <footer>Evidence before eloquence · Validation before promotion · Human review recommended</footer>
+  <div id="page-horizontal-scroll" class="page-horizontal-scroll" role="region" aria-label="页面横向滚动条，拖动可左右查看" tabindex="0" hidden><div id="page-horizontal-scroll-content" class="page-horizontal-scroll-content"></div></div>
+  <script type="module" src="/assets/js/app.js?v=20260920-scroll1"></script>
+</body>
+</html>

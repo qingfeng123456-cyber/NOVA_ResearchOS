@@ -1,0 +1,376 @@
+{
+  "benchmark_version": "1.0",
+  "seed": 20260913,
+  "generator_version": "1.0",
+  "generator_commit": "NOT_GIT_REPOSITORY",
+  "cases": [
+    {
+      "case_id": "train_lit_audit_001",
+      "split": "train",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/train/train_lit_audit_001.json",
+      "input_sha256": "d93302431301a097f6b71ceab5de0567aca241f4a27de6c01f9b34e4f9e2e9f8",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "train_lit_audit_002",
+      "split": "train",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/train/train_lit_audit_002.json",
+      "input_sha256": "b51c4614d5180331a58a5e37235bd9eac5d8c3501f5431439965edcadf1b94ae",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "train_lit_audit_003",
+      "split": "train",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/train/train_lit_audit_003.json",
+      "input_sha256": "650044cffccbdd53a386b356a56879c2b4bef83b090fa04832d74dfe518fabda",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "train_lit_audit_004",
+      "split": "train",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/train/train_lit_audit_004.json",
+      "input_sha256": "bc2dc091b0105bcc4947a7a557274bdeccc59d7c086cb00c599cd7fe31a938e0",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "train_lit_audit_005",
+      "split": "train",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/train/train_lit_audit_005.json",
+      "input_sha256": "09363c9f57d545cd9d1e5d363507ac6c8846352105ea6c17d8b6568a70c86641",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "train_lit_audit_006",
+      "split": "train",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/train/train_lit_audit_006.json",
+      "input_sha256": "7294c4aff2018c406695a810ff8c8ccd95e9e241e28616519da2395551b5bea5",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "train_exp_doctor_001",
+      "split": "train",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/train/train_exp_doctor_001.json",
+      "input_sha256": "3b7a06c61e34dd04bde5302bc04dae479f46a0acc50c07c50b959236067e95e7",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "train_exp_doctor_002",
+      "split": "train",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/train/train_exp_doctor_002.json",
+      "input_sha256": "b09f5f170394497aa8072bba0f337040802944433a00e839d6ca799e90924c66",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "train_exp_doctor_003",
+      "split": "train",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/train/train_exp_doctor_003.json",
+      "input_sha256": "57044cd156971ce76e9e75ae9af50f79310416936047ba683860ff8d54d71757",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "train_exp_doctor_004",
+      "split": "train",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/train/train_exp_doctor_004.json",
+      "input_sha256": "511c94628ebdc29b644791f5a8b7143ee6a2f05de0033f249f864cc3bd1cd1db",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "train_exp_doctor_005",
+      "split": "train",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/train/train_exp_doctor_005.json",
+      "input_sha256": "005f3bf38095bcfe1b1b51f4a26bbf54b3fad2af67dd4f443d1de016a26ace93",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "train_exp_doctor_006",
+      "split": "train",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/train/train_exp_doctor_006.json",
+      "input_sha256": "a186e6da54b3d55e595a3626ea337b0302726b3ced0ae3350ba3428e1ae374a9",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "train_idea_forge_001",
+      "split": "train",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/train/train_idea_forge_001.json",
+      "input_sha256": "ca96699bc9ebf81b8043fae860cbfb92e5b05250ddbd11f81de1886b6a9d3459",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "train_idea_forge_002",
+      "split": "train",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/train/train_idea_forge_002.json",
+      "input_sha256": "861f141770fa9de185c9502c96afd89afd22dec4a647d4f84a5d5e8576f5d91a",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "train_idea_forge_003",
+      "split": "train",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/train/train_idea_forge_003.json",
+      "input_sha256": "6fcbd700f9593bfe8fa122999599cd09574f9ea5893b1881565bfbdc3e123de1",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "train_idea_forge_004",
+      "split": "train",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/train/train_idea_forge_004.json",
+      "input_sha256": "5a6114c17b77b95504a388576378adbf93de1940bd172d33317d48656306773d",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "train_idea_forge_005",
+      "split": "train",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/train/train_idea_forge_005.json",
+      "input_sha256": "71e32f5d38d2e9a3530a84796674f191553b271e4523d0831a9f0af4c6e69031",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "train_idea_forge_006",
+      "split": "train",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/train/train_idea_forge_006.json",
+      "input_sha256": "0f2430a9ba31ea03ad8ecb7868ff0e5772b69ea58933eb017c10ede6e337ef0b",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "dev_lit_audit_001",
+      "split": "dev",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/dev/dev_lit_audit_001.json",
+      "input_sha256": "90569454e80c2fdf0aa5356dd9b17818ca95e1d542dd81a311cf807074896b94",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "dev_lit_audit_002",
+      "split": "dev",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/dev/dev_lit_audit_002.json",
+      "input_sha256": "7349d34444b1982688e8ecf84bb25ae46d3bd36205e95eb6809d2775a470a0b1",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "dev_lit_audit_003",
+      "split": "dev",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/dev/dev_lit_audit_003.json",
+      "input_sha256": "a4a46ebeee2206636e6d936bc3bf5c2ad5d236b15f2633cab1dce90ba8520d2f",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "dev_exp_doctor_001",
+      "split": "dev",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/dev/dev_exp_doctor_001.json",
+      "input_sha256": "e474eced1d444d3c56e7e0ed71c17970ab1c3d5c1122ff74de93b0fdc994392d",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "dev_exp_doctor_002",
+      "split": "dev",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/dev/dev_exp_doctor_002.json",
+      "input_sha256": "71363a8530d4c53ba048e2d0a2594759385d5760312c94814f33331cac395519",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "dev_exp_doctor_003",
+      "split": "dev",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/dev/dev_exp_doctor_003.json",
+      "input_sha256": "b031ec4bc4ec408d904e19b84f0ff05782fff5209ada756f274e3ffd3581a8dd",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "dev_idea_forge_001",
+      "split": "dev",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/dev/dev_idea_forge_001.json",
+      "input_sha256": "7bd6b260dd33ae96e2a45372cb935d7c48379cca740fa6d998e1f4d86a589d89",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "dev_idea_forge_002",
+      "split": "dev",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/dev/dev_idea_forge_002.json",
+      "input_sha256": "6bda9171cc9501c06573bec4d8b09eae54d55cf9232b973990ad416171bab2d7",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "dev_idea_forge_003",
+      "split": "dev",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/dev/dev_idea_forge_003.json",
+      "input_sha256": "d9e6ea9aa83402552e59d61f5fa72fc1ddf678ce49060e20ec1e565e7d16d8df",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "validation_lit_audit_001",
+      "split": "validation",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/validation/validation_lit_audit_001.json",
+      "input_sha256": "616add955810a495a1adf039ba016922e5b1ec03288d571b76041f0013135a07",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "validation_lit_audit_002",
+      "split": "validation",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/validation/validation_lit_audit_002.json",
+      "input_sha256": "ab446bff56890d945818da03dadaef163be1c15337be5437566ccf254f6b3d75",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "validation_lit_audit_003",
+      "split": "validation",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/validation/validation_lit_audit_003.json",
+      "input_sha256": "2c8966ade4ccb3f635eb3d8d4aa5d5c7182c90512eb8afcbb391a9929d966f32",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "validation_exp_doctor_001",
+      "split": "validation",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/validation/validation_exp_doctor_001.json",
+      "input_sha256": "8e5605cae987dddb1dd1b9ce934e29824a5e5eb05a4f80d8a6d1bf3a6e535db2",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "validation_exp_doctor_002",
+      "split": "validation",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/validation/validation_exp_doctor_002.json",
+      "input_sha256": "5796b73480daeb92bfa08a4b4b49e29ad9c76608fe0c98be539d7214995749ba",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "validation_exp_doctor_003",
+      "split": "validation",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/validation/validation_exp_doctor_003.json",
+      "input_sha256": "9c2f1b981b8674c4857928f17e542253c8104d39050c8f958e7daedc3a1f3c0c",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "validation_idea_forge_001",
+      "split": "validation",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/validation/validation_idea_forge_001.json",
+      "input_sha256": "49fb4f26b000be4b8f289772b0bab11e079e0c6e055a48169802a4cfd67be272",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "validation_idea_forge_002",
+      "split": "validation",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/validation/validation_idea_forge_002.json",
+      "input_sha256": "c5eeb02dd715d08e13af36c6a47b56a86a90d258726a2e6208458232965cfdc2",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "validation_idea_forge_003",
+      "split": "validation",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/validation/validation_idea_forge_003.json",
+      "input_sha256": "51fb6080dcde3d9f7b496bf8ce57c5ae0200d1548a2f5a8623f6a1e2af7fbd56",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "test_lit_audit_001",
+      "split": "test",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/test/test_lit_audit_001.json",
+      "input_sha256": "149207ef83a53c7ed04220e41da2e0c3a7e017605a7916943f81666c4c0a0410",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "test_lit_audit_002",
+      "split": "test",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/test/test_lit_audit_002.json",
+      "input_sha256": "3d5818b4f817f00bdbca1ce43a17d15bbd07d95e664e71dede75110482e6f085",
+      "answer_sha256": "9fe714d71d1e5d7532c6d82309e3dbfdf0ff45e1b5b298c1585cf0e44fc821c9"
+    },
+    {
+      "case_id": "test_lit_audit_003",
+      "split": "test",
+      "task_kind": "lit_audit",
+      "input_path": "data/benchmark/test/test_lit_audit_003.json",
+      "input_sha256": "f31957c21baa77ba55de0af7a2543cac25c13b0851bcbb3da456842a6ec11b23",
+      "answer_sha256": "77e104f04707c7366fcb5e3409fac2c5b158fc383d4f335f21133f0fb339ae37"
+    },
+    {
+      "case_id": "test_exp_doctor_001",
+      "split": "test",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/test/test_exp_doctor_001.json",
+      "input_sha256": "3239c5759c180fb1eac46ef7de37d84a1f0c6d6f6fbe411100434889bda72394",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "test_exp_doctor_002",
+      "split": "test",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/test/test_exp_doctor_002.json",
+      "input_sha256": "2b4561e2825f22e882a698b959e23bb81dc5c804a9bef7d8ce4c0ce0aa6d347d",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "test_exp_doctor_003",
+      "split": "test",
+      "task_kind": "exp_doctor",
+      "input_path": "data/benchmark/test/test_exp_doctor_003.json",
+      "input_sha256": "1a5d0077c921cea45cda70d1f9215297ada9c4a10f6e760df73c62a17b624047",
+      "answer_sha256": "bc92a650f32d4f5b996d87b8d2ecd764be89380732a528a3c25c775a73ecb02e"
+    },
+    {
+      "case_id": "test_idea_forge_001",
+      "split": "test",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/test/test_idea_forge_001.json",
+      "input_sha256": "9d99a85214815eba6b8b89f1fe631ca9ee272b2eca77859bce19803f2475989f",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "test_idea_forge_002",
+      "split": "test",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/test/test_idea_forge_002.json",
+      "input_sha256": "5041001144fbd4aa7c9953c74cc8edff328c393949834c3d3a6776112678711c",
+      "answer_sha256": "cb49c70b7bdf1d174bc5c3cea2a53392e3fd988e951e81f5279fba7c02df8578"
+    },
+    {
+      "case_id": "test_idea_forge_003",
+      "split": "test",
+      "task_kind": "idea_forge",
+      "input_path": "data/benchmark/test/test_idea_forge_003.json",
+      "input_sha256": "f7c3ba7112dbf28f307ec2a24b56304afa5e8f7b4ff71f5d44fd1bf14d5ad695",
+      "answer_sha256": "580085dbf8127ba6687aff9d36dcde48c0c85e0779731751fe3128ea0a1b09fd"
+    }
+  ],
+  "split_hashes": {
+    "train": "ce6187e351b0af620f3f8fd9f88f44b0c2a172e7ec616988dc392ddbaf825303",
+    "dev": "cc8ad25cf87244d3483e460761b9da8901aac258a504732ab39436580e9da5cf",
+    "validation": "4b9c03c12509749b34f485680e4d58649ba1028f636486ec83174e1138e9dfc9",
+    "test": "6e6632f52786a25129ca21eee3ed579947cb8b22a077327d285671397e9e5455"
+  },
+  "synthetic": true,
+  "notice": "All benchmark paper cards and experiment observations are teaching synthetic data."
+}

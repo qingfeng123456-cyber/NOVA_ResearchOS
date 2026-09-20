@@ -1,0 +1,1 @@
+{"budget_class":"medium","bundle_rel":"data/demo/experiment","case_id":"dev_exp_doctor_003","constraints":{},"materials":{},"namespace":"benchmark/dev","objective":"Diagnose the supplied experiment bundle for leakage, unfair comparison, metric mismatch, seed bias and ineffective ablation. [synthetic variant 3; nonce 43778]","task_kind":"exp_doctor"}

@@ -1,0 +1,77 @@
+{
+  "cases": [
+    {
+      "case_id": "test_exp_doctor_001",
+      "task_kind": "exp_doctor",
+      "baseline": 0.9377777777777778,
+      "candidate": 1.0,
+      "delta": 0.06222222222222218
+    },
+    {
+      "case_id": "test_exp_doctor_002",
+      "task_kind": "exp_doctor",
+      "baseline": 0.9377777777777778,
+      "candidate": 1.0,
+      "delta": 0.06222222222222218
+    },
+    {
+      "case_id": "test_exp_doctor_003",
+      "task_kind": "exp_doctor",
+      "baseline": 0.9377777777777778,
+      "candidate": 1.0,
+      "delta": 0.06222222222222218
+    },
+    {
+      "case_id": "test_idea_forge_001",
+      "task_kind": "idea_forge",
+      "baseline": 0.8033333333333333,
+      "candidate": 0.9700000000000001,
+      "delta": 0.16666666666666674
+    },
+    {
+      "case_id": "test_idea_forge_002",
+      "task_kind": "idea_forge",
+      "baseline": 0.8033333333333333,
+      "candidate": 0.9700000000000001,
+      "delta": 0.16666666666666674
+    },
+    {
+      "case_id": "test_idea_forge_003",
+      "task_kind": "idea_forge",
+      "baseline": 0.9700000000000001,
+      "candidate": 0.9700000000000001,
+      "delta": 0.0
+    },
+    {
+      "case_id": "test_lit_audit_001",
+      "task_kind": "lit_audit",
+      "baseline": 0.7,
+      "candidate": 1.0,
+      "delta": 0.30000000000000004
+    },
+    {
+      "case_id": "test_lit_audit_002",
+      "task_kind": "lit_audit",
+      "baseline": 0.7,
+      "candidate": 1.0,
+      "delta": 0.30000000000000004
+    },
+    {
+      "case_id": "test_lit_audit_003",
+      "task_kind": "lit_audit",
+      "baseline": 1.0,
+      "candidate": 1.0,
+      "delta": 0.0
+    }
+  ],
+  "summary": {
+    "mean": 0.12444444444444445,
+    "low": 0.05777777777777778,
+    "high": 0.19950617283950622
+  },
+  "win_tie_loss": {
+    "win": 7,
+    "tie": 2,
+    "loss": 0
+  }
+}

@@ -1,0 +1,15 @@
+team_templates:
+  single_agent:
+    roles: [single_agent]
+  fixed_four:
+    roles: [director, research_generalist, evidence_auditor, synthesis]
+  lite_lit:
+    roles: [director, literature_scout, evidence_auditor, synthesis]
+  deep_lit:
+    roles: [director, literature_scout, reviewer, evidence_auditor, synthesis]
+  experiment:
+    roles: [director, data_analyst, experiment_architect, evidence_auditor, synthesis]
+  idea_team:
+    roles: [director, literature_scout, hypothesis, experiment_architect, reviewer, evidence_auditor, synthesis]
+  full_research:
+    roles: [director, literature_scout, hypothesis, experiment_architect, data_analyst, reviewer, evidence_auditor, synthesis]

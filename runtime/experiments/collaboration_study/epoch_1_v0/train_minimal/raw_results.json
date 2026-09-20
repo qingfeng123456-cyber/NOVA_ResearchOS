@@ -1,0 +1,152 @@
+{
+  "experiment_schema": "1.0",
+  "created_at": "2026-09-20T08:42:49.678650+00:00",
+  "benchmark_version": "1.0",
+  "benchmark_seed": 20260913,
+  "split": "train",
+  "split_hash": "ce6187e351b0af620f3f8fd9f88f44b0c2a172e7ec616988dc392ddbaf825303",
+  "policy_version": "v0",
+  "mode": "fixture",
+  "model": "fixture-v1",
+  "collaboration_strategy": "never",
+  "collaboration_threshold": 0.6,
+  "repeat": 1,
+  "results": [
+    {
+      "evaluation_id": "eval_f35a3f37cb874e84af4e811c9073d6f1",
+      "run_id": "run_5324d12a0974427f",
+      "task_kind": "lit_audit",
+      "policy_version": "v0",
+      "split": "train",
+      "primary_score": 0.7,
+      "metrics": {
+        "claim_accuracy": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 0.5,
+        "contradiction_recall": 0.0,
+        "unsupported_claim_rate": 0.0,
+        "format_validity": 1.0
+      },
+      "severe_error_count": 1,
+      "cost_units": 3.9000000000000004,
+      "latency_ms": 125.10699999984354,
+      "evaluator_version": "1.0",
+      "case_id": "train_lit_audit_001"
+    },
+    {
+      "evaluation_id": "eval_527e2ab4919c4b31b4da3aee24ca63ad",
+      "run_id": "run_01d482d4749b41ee",
+      "task_kind": "lit_audit",
+      "policy_version": "v0",
+      "split": "train",
+      "primary_score": 0.7,
+      "metrics": {
+        "claim_accuracy": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 0.5,
+        "contradiction_recall": 0.0,
+        "unsupported_claim_rate": 0.0,
+        "format_validity": 1.0
+      },
+      "severe_error_count": 1,
+      "cost_units": 3.9000000000000004,
+      "latency_ms": 179.31010000029346,
+      "evaluator_version": "1.0",
+      "case_id": "train_lit_audit_002"
+    },
+    {
+      "evaluation_id": "eval_6381cd3a2deb45daab24f24bd3fcd7a8",
+      "run_id": "run_9cd10d920eba4881",
+      "task_kind": "lit_audit",
+      "policy_version": "v0",
+      "split": "train",
+      "primary_score": 0.7,
+      "metrics": {
+        "claim_accuracy": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 0.5,
+        "contradiction_recall": 0.0,
+        "unsupported_claim_rate": 0.0,
+        "format_validity": 1.0
+      },
+      "severe_error_count": 1,
+      "cost_units": 3.9000000000000004,
+      "latency_ms": 129.22759999992195,
+      "evaluator_version": "1.0",
+      "case_id": "train_lit_audit_003"
+    },
+    {
+      "evaluation_id": "eval_da854ac8f15040b7b1ab4bfc2fdeda9a",
+      "run_id": "run_17a38d3d904b4048",
+      "task_kind": "lit_audit",
+      "policy_version": "v0",
+      "split": "train",
+      "primary_score": 0.7,
+      "metrics": {
+        "claim_accuracy": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 0.5,
+        "contradiction_recall": 0.0,
+        "unsupported_claim_rate": 0.0,
+        "format_validity": 1.0
+      },
+      "severe_error_count": 1,
+      "cost_units": 3.9000000000000004,
+      "latency_ms": 118.74269999998432,
+      "evaluator_version": "1.0",
+      "case_id": "train_lit_audit_004"
+    },
+    {
+      "evaluation_id": "eval_ece2dd26781d424cb626cd31af374b04",
+      "run_id": "run_ba4fc2abad8b4172",
+      "task_kind": "lit_audit",
+      "policy_version": "v0",
+      "split": "train",
+      "primary_score": 0.7,
+      "metrics": {
+        "claim_accuracy": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 0.5,
+        "contradiction_recall": 0.0,
+        "unsupported_claim_rate": 0.0,
+        "format_validity": 1.0
+      },
+      "severe_error_count": 1,
+      "cost_units": 3.9000000000000004,
+      "latency_ms": 112.53340000030221,
+      "evaluator_version": "1.0",
+      "case_id": "train_lit_audit_005"
+    },
+    {
+      "evaluation_id": "eval_6070900ecd4e4623a2febd9b7dcef675",
+      "run_id": "run_d498b6fff3bf4e11",
+      "task_kind": "lit_audit",
+      "policy_version": "v0",
+      "split": "train",
+      "primary_score": 0.7,
+      "metrics": {
+        "claim_accuracy": 1.0,
+        "citation_precision": 1.0,
+        "citation_recall": 0.5,
+        "contradiction_recall": 0.0,
+        "unsupported_claim_rate": 0.0,
+        "format_validity": 1.0
+      },
+      "severe_error_count": 1,
+      "cost_units": 3.9000000000000004,
+      "latency_ms": 118.20200000011027,
+      "evaluator_version": "1.0",
+      "case_id": "train_lit_audit_006"
+    }
+  ],
+  "summary": {
+    "cases": 6,
+    "primary_score": 0.6999999999999998,
+    "severe_errors": 6,
+    "cost_units": 23.4,
+    "latency_ms": 783.1228000004558,
+    "score_by_task": {
+      "lit_audit": 0.6999999999999998
+    }
+  }
+}

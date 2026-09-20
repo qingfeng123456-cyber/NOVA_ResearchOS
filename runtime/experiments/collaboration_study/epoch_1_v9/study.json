@@ -1,0 +1,12 @@
+{
+  "protocol": "failure-conditioned risk review; train -> dev -> independent validation",
+  "mode": "fixture",
+  "parent_version": "v9",
+  "epoch": 1,
+  "train_cases": 6,
+  "train_failure_count": 0,
+  "source_failure_ids": [],
+  "threshold_candidates": [],
+  "status": "NO_CANDIDATE",
+  "test_accessed": false
+}

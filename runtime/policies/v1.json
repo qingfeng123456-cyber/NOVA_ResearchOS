@@ -1,0 +1,31 @@
+{
+  "version": "v1",
+  "parent_version": "v0",
+  "status": "rejected",
+  "change_type": "prompt",
+  "change_summary": "Prompt-only novelty/citation wording candidate",
+  "patch": {},
+  "source_failure_ids": [],
+  "dev_metrics": {
+    "baseline_score": 0.8137037037037037,
+    "candidate_score": 0.8137037037037037
+  },
+  "validation_metrics": {},
+  "gate": {
+    "passed": false,
+    "reasons": [
+      "FAIL: primary_score_delta >= 0.03",
+      "PASS: severe_error_rate_not_increased",
+      "PASS: cost_ratio <= 1.25",
+      "PASS: latency_ratio <= 1.35",
+      "PASS: non_degradation_rate >= 0.6"
+    ],
+    "primary_score_delta": 0.0,
+    "severe_error_delta": 0.0,
+    "cost_ratio": 1.0,
+    "latency_ratio": 0.9958996954097092,
+    "non_degradation_rate": 1.0
+  },
+  "created_at": "2026-09-13T07:36:00.036178Z",
+  "published_at": null
+}

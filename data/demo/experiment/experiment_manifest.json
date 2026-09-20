@@ -1,0 +1,8 @@
+{
+  "case_id": "demo_exp_001",
+  "run_type": "ablation",
+  "reported_metric": "macro_f1",
+  "declared_seed_count": 1,
+  "synthetic": true
+}
+

@@ -1,0 +1,23 @@
+:root {
+  color-scheme: dark;
+  --bg: #070a12;
+  --panel: rgba(14, 20, 36, .84);
+  --panel-strong: #10182b;
+  --line: rgba(137, 164, 218, .18);
+  --line-hot: rgba(91, 202, 255, .62);
+  --text: #eaf1ff;
+  --muted: #8291ae;
+  --cyan: #55d8ff;
+  --blue: #718bff;
+  --violet: #a879ff;
+  --green: #55e6ae;
+  --red: #ff6f91;
+  --amber: #ffd166;
+  --radius: 16px;
+  --shadow: 0 20px 60px rgba(0, 0, 0, .28);
+  font-family: Inter, "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(circle at 52% -10%, #17254b 0, var(--bg) 38%); color: var(--text); min-height: 100vh; }
+button, select, textarea { font: inherit; }
+

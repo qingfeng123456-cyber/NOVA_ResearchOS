@@ -1,0 +1,14 @@
+{
+  "version": "v0",
+  "parent_version": null,
+  "status": "baseline",
+  "change_type": "baseline",
+  "change_summary": "Frozen baseline: search → summarize → cite",
+  "patch": {},
+  "source_failure_ids": [],
+  "dev_metrics": {},
+  "validation_metrics": {},
+  "gate": null,
+  "created_at": "2026-09-13T07:35:55.498340Z",
+  "published_at": null
+}

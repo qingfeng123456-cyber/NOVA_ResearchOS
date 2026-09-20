@@ -1,0 +1,16 @@
+allowed:
+  - search_corpus
+  - verify_passage
+  - read_experiment_bundle
+  - diagnose_bundle
+  - describe
+  - group_mean_std
+  - paired_delta
+  - bootstrap_ci
+  - check_missing
+  - check_duplicates
+  - compare_runs
+  - compute_effect_size
+  - check_constraints
+denied_patterns: [shell, eval, exec, subprocess, powershell, cmd]
+

@@ -1,0 +1,111 @@
+{
+  "epoch": 1,
+  "training_runs": 18,
+  "failure_attribution": {
+    "total": 18,
+    "reusable": 18,
+    "by_target": {
+      "tool_ordering": 12,
+      "prompt": 6
+    },
+    "by_code": {
+      "contradiction_missed": 6,
+      "experiment_issue_missed": 6,
+      "proposal_constraint_violation": 6
+    },
+    "source_failure_ids": [
+      "failure_d921842396aa48ec951e26515591c25f",
+      "failure_8bda3a5eaef942b789780b937db962ec",
+      "failure_83a7ec56b9e3474fa644ca845d5fb413",
+      "failure_9863b7b7be9d48489daaac37a040b247",
+      "failure_983b5532292e41db9e4eab1bbb04adf0",
+      "failure_6fdc3da29a714b40a9a7ed6ca188ed23",
+      "failure_303aa672d7d54517a87f432b174cc990",
+      "failure_34f76e0b5fb74257a2597a50a02fbed0",
+      "failure_1530ce2e0c524565894e8c4087d62399",
+      "failure_0fc76fc3279a40258ca4bc0202fc50f8",
+      "failure_5391a6767bda4646be599a75a2e0e426",
+      "failure_fdc2c42c8085435cb9c27af022651055",
+      "failure_9e4c3319ae574f1ba00a0146fdf25870",
+      "failure_e425e45c52aa40d9855f187fd3b43d1e",
+      "failure_6ae8ed41e13f4414b30f68e8f92db788",
+      "failure_ba688800c633494f82617e068ba1c1dd",
+      "failure_3a09c40df2764779b4b46d82fce3cdfa",
+      "failure_a2eb12a5934f4774855930337fbc4601"
+    ]
+  },
+  "rejected_candidate": "v8",
+  "candidate": "v9",
+  "outcome": "PROMOTE",
+  "production": "v9",
+  "gate": {
+    "passed": true,
+    "reasons": [
+      "PASS: primary_score_delta >= 0.03",
+      "PASS: severe_error_rate_not_increased",
+      "PASS: cost_ratio <= 1.25",
+      "PASS: latency_ratio <= 1.35",
+      "PASS: non_degradation_rate >= 0.6"
+    ],
+    "primary_score_delta": 0.1762962962962963,
+    "severe_error_delta": -9.0,
+    "cost_ratio": 1.03030303030303,
+    "latency_ratio": 1.1462829992188404,
+    "non_degradation_rate": 1.0
+  },
+  "skill": {
+    "skill_id": "contradiction_first_literature_review",
+    "version": 1,
+    "scope": "lit_audit_conflict",
+    "triggers": [
+      "multiple sources address the same scoped claim",
+      "conflicting metric or population"
+    ],
+    "steps": [
+      "normalize claim scope",
+      "retrieve supporting evidence",
+      "retrieve contradictory evidence",
+      "verify exact passages",
+      "compare dataset, population and metric",
+      "assign qualified confidence"
+    ],
+    "anti_patterns": [
+      "majority vote by paper count",
+      "abstract wording as causal proof"
+    ],
+    "source_run_ids": [
+      "run_2a2a56de338d4bf2",
+      "run_2bbc0408a001403c",
+      "run_3ed41d8a9d844472",
+      "run_671c987d58f5446c",
+      "run_a931813b7b0e4ed6",
+      "run_f5eefaf76ace4820"
+    ],
+    "validation_history": {
+      "pass_rate": 1.0,
+      "mean_score": 0.99
+    },
+    "status": "promoted"
+  },
+  "team_policy": {
+    "version": "team-v10",
+    "candidate_policy_version": "v10",
+    "outcome": "REJECT",
+    "selected_after_learning": "lite_lit",
+    "gate": {
+      "passed": false,
+      "reasons": [
+        "FAIL: primary_score_delta >= 0.03",
+        "PASS: severe_error_rate_not_increased",
+        "PASS: cost_ratio <= 1.25",
+        "PASS: latency_ratio <= 1.35",
+        "PASS: non_degradation_rate >= 0.6"
+      ],
+      "primary_score_delta": 0.0,
+      "severe_error_delta": 0.0,
+      "cost_ratio": 1.022549019607843,
+      "latency_ratio": 1.012051587776445,
+      "non_degradation_rate": 1.0
+    }
+  }
+}

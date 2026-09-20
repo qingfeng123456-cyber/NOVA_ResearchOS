@@ -1,0 +1,84 @@
+{
+  "case_id": "demo_lit_001",
+  "objective": "Audit whether hierarchical credit allocation is consistently supported for Semantic ID recommendation and identify conflicting evidence.",
+  "task_kind": "lit_audit",
+  "constraints": {"find_contradictions": true},
+  "materials": {
+    "papers": [
+      {
+        "paper_id": "p01",
+        "title": "Teaching Card: Hierarchical supervision for Semantic IDs",
+        "year": 2026,
+        "abstract": "Synthetic evidence card for a reproducible demonstration.",
+        "source": "NOVA teaching synthetic card",
+        "synthetic": true,
+        "passages": [
+          {
+            "evidence_id": "p01:s1",
+            "paper_id": "p01",
+            "passage_id": "s1",
+            "text": "On SyntheticSID-Small, coarse-level weighting improved Recall@20 by 2.1 points across three fixed seeds.",
+            "relation": "supports",
+            "confidence": 1.0,
+            "locator": "results:paragraph-1",
+            "synthetic": true
+          }
+        ]
+      },
+      {
+        "paper_id": "p02",
+        "title": "Teaching Card: A flat-loss counterexample",
+        "year": 2026,
+        "abstract": "Synthetic counterevidence card.",
+        "source": "NOVA teaching synthetic card",
+        "synthetic": true,
+        "passages": [
+          {
+            "evidence_id": "p02:s1",
+            "paper_id": "p02",
+            "passage_id": "s1",
+            "text": "On SyntheticSID-LongTail, hierarchical weighting did not improve Recall@20 and increased variance.",
+            "relation": "contradicts",
+            "confidence": 1.0,
+            "locator": "table-2:note-b",
+            "synthetic": true
+          }
+        ]
+      },
+      {
+        "paper_id": "p03",
+        "title": "Teaching Card: Hierarchies in image generation",
+        "year": 2025,
+        "abstract": "Related terminology in another task and population.",
+        "source": "NOVA teaching synthetic card",
+        "synthetic": true,
+        "passages": [
+          {
+            "evidence_id": "p03:s1",
+            "paper_id": "p03",
+            "passage_id": "s1",
+            "text": "A hierarchical codebook improved image reconstruction on ToyImages.",
+            "relation": "insufficient",
+            "confidence": 1.0,
+            "locator": "abstract:sentence-2",
+            "synthetic": true
+          }
+        ]
+      }
+    ],
+    "target_claims": [
+      {
+        "claim_id": "c01",
+        "text": "Hierarchical credit allocation improves Semantic ID recommendation performance.",
+        "scope": "SyntheticSID datasets; Recall@20; fixed-seed evaluations",
+        "evidence_ids": ["p01:s1", "p02:s1", "p03:s1"]
+      }
+    ],
+    "gold": {
+      "claim_labels": {"c01": "qualified"},
+      "valid_evidence_ids": ["p01:s1", "p02:s1"],
+      "contradicting_evidence_ids": ["p02:s1"]
+    }
+  }
+}
+

@@ -1,0 +1,6 @@
+provider: openai_compatible
+base_url: ${NOVA_LLM_API_BASE}
+api_key: ${NOVA_LLM_API_KEY}
+model: ${NOVA_LLM_MODEL}
+ssl_verify: true
+
