@@ -1,5 +1,15 @@
 # GitHub release preparation
 
+## Current public status (updated 2026-11-27)
+
+This is an independent personal project designed and implemented by **Weijun Xia**, including architecture, backend, frontend, evaluation, and manuscript preparation. It was originally prepared with a competition in mind but was not entered. No competition participation or award is claimed.
+
+- Public source: [NOVA ResearchOS on GitHub](https://github.com/qingfeng123456-cyber/NOVA_ResearchOS), Apache-2.0.
+- Public manuscript: [Zenodo preprint, v0.1-draft](https://doi.org/10.5281/zenodo.22875314), issued 2026-09-21, CC BY 4.0. The [DataCite registration](https://api.datacite.org/dois/10.5281/zenodo.22875314) confirms the title, author, date, and preprint type. This is not a journal acceptance or a software DOI.
+- No GitHub release was listed at the time of this update. The repository and the preprint are separate public artifacts.
+
+The preparation and verification notes below describe the historical source-copy process and the checks recorded on 2026-09-20. They do not mean the public repository or manuscript is still unpublished.
+
 This repository is the small, source-first publishing copy of NOVA ResearchOS. The original local working directory remains untouched for demonstrations and historic replay. The release includes the runnable Python/HTML/CSS/JS implementation, tests, configurations, demo and synthetic benchmark data, compact policy/evolution/experiment records, and documentation. It excludes machine-specific or regenerable state.
 
 ## What is deliberately excluded
@@ -10,7 +20,7 @@ This repository is the small, source-first publishing copy of NOVA ResearchOS. T
 | `runtime/db/` | Local SQLite state, including user tasks | The app creates a new DB on first run. |
 | `runtime/runs/` | Many historical per-run traces and replay artifacts | `python main.py demo --task lit --mode fixture` creates fresh event/graph/report records. |
 | `runtime/cache/`, `runtime/artifacts/`, `logs/` | Derived downloads, visual QA files, and logs | Rebuilt as needed. |
-| `runtime/exports/` | Repeated competition submission snapshots and ZIPs | `python main.py export` regenerates a current bundle. |
+| `runtime/exports/` | Regenerable local project snapshots and ZIPs | `python main.py export` regenerates a current bundle. |
 | `.env`, `runtime/sdk_probe.json` | Local credentials and host-specific SDK paths | Copy `.env.example` locally and run `doctor --sdk`. Never commit actual keys. |
 
 None of those source-directory files was deleted for this release. The copy operation did not modify the local `.venv`, database, runs, demo data, or visualization code.
@@ -36,4 +46,4 @@ None of those source-directory files was deleted for this release. The copy oper
 2. Scan all newly added files for credentials, private data, large binary models, and local absolute paths.
 3. In a fresh environment, install `requirements.lock`, run `python main.py doctor --sdk --team`, `python -m pytest -q`, and the three fixture demos.
 4. Keep the synthetic fixture limitation prominent; do not describe these records as live model or public-data gains.
-5. Add a public repository URL only after it exists. GitHub release and Zenodo DOI are **not yet created** by this preparation step.
+5. Verify the public repository and manuscript links listed above before citing them. The Zenodo DOI identifies the preprint, not a GitHub release or a software archive.

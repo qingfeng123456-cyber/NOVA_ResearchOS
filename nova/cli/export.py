@@ -12,6 +12,7 @@ from nova.settings import PROJECT_ROOT, settings
 EXCLUDED_NAMES = {
     ".env",
     ".git",
+    ".idea",
     ".venv",
     "__pycache__",
     ".pytest_cache",
@@ -35,7 +36,7 @@ def _hashes(root: Path) -> list[str]:
 
 def export_bundle() -> int:
     stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
-    export_root = settings.runtime_dir / "exports" / f"NOVA_Submission_{stamp}"
+    export_root = settings.runtime_dir / "exports" / f"NOVA_ResearchOS_{stamp}"
     source = export_root / "source"
     export_root.mkdir(parents=True, exist_ok=False)
     shutil.copytree(PROJECT_ROOT, source, ignore=_ignore)

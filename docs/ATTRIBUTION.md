@@ -1,6 +1,12 @@
 # Attribution and Design Provenance
 
-NOVA is an independent implementation based on the engineering specification included in this repository. No Auto Paper HTML/CSS/JS or unlicensed third-party implementation was copied.
+NOVA ResearchOS is an independent personal project by **Weijun Xia**, its sole human developer. He is responsible for the system architecture, backend, frontend, evaluation pipeline, and accompanying manuscript draft. Software Agent “teams” describe the implementation's roles, not a team of human contributors.
+
+The project was initially prepared with a competition in mind but was not entered. It carries no claim of competition participation, ranking, or award. The accompanying manuscript is publicly archived as a [Zenodo preprint, DOI 10.5281/zenodo.22875314](https://doi.org/10.5281/zenodo.22875314), version `v0.1-draft`, issued 21 September 2026. The [official DataCite metadata](https://api.datacite.org/dois/10.5281/zenodo.22875314) identifies Weijun Xia as its creator and the resource type as Preprint. This identifier belongs to the manuscript, not to a software release. No arXiv posting, journal submission, or journal acceptance is claimed.
+
+AI assistance contributed to the manuscript's drafting, editing, and diagram layout. This assistance is distinct from human authorship and does not validate scientific claims; the named human author is responsible for reviewing the content and following any eventual venue's disclosure requirements.
+
+NOVA is an independent implementation based on the project's engineering specifications. No Auto Paper HTML/CSS/JS or unlicensed third-party implementation was copied.
 
 Design ideas acknowledged:
 

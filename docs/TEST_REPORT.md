@@ -2,6 +2,18 @@
 
 Date: 2026-09-20. Verified interpreter: project-local Python 3.11.15.
 
+## Public-materials update verification (2026-11-27)
+
+Scope: individual authorship, project/competition status, public preprint links, software citation metadata, and generic reproducibility-export naming. No research algorithm or recorded benchmark score was changed.
+
+- Python regression suite: **40 passed**, four existing third-party deprecation warnings, 24.01 s. The first attempt encountered permissions errors in Windows' default pytest temporary directory; the complete rerun passed using a fresh directory under ignored `runtime/cache/` via `--basetemp`.
+- Frontend checks: **6 passed** across `team_state.test.mjs`, `evidence_galaxy.test.mjs`, and `page_horizontal_scroll.test.mjs` (five plus one tests in two invocations).
+- Actual export smoke check: **PASS**. A `NOVA_ResearchOS_<timestamp>.zip` bundle was created; it includes `CITATION.cff` and `docs/PROJECT_OVERVIEW.md` and excludes `.git`, `.idea`, and `.env`.
+- Updated public Markdown links and `git diff --check`: **PASS**. Project author metadata and citation YAML were also checked.
+- Public source and raw README: reachable. The [official DataCite record](https://api.datacite.org/dois/10.5281/zenodo.22875314) confirms the manuscript's registered preprint DOI, exact title, sole creator Xia, Weijun, issue date 2026-09-21, and `v0.1-draft` version. Direct Zenodo landing-page access was restricted in this environment.
+
+These checks do not rerun the historical performance measurements or add live-model/public-corpus research results. The sections below retain the original 2026-09-20 verification history.
+
 ## Automated tests
 
 Last complete run:
@@ -35,7 +47,7 @@ deprecation warning. No NOVA test failed.
 - live Uvicorn and visual browser replay: PASS.
 - compileall: PASS.
 - performance harness: PASS; cold 3605.365 ms, warm mean 155.024 ms, warm p95 191.184 ms, 6.451 sequential missions/s, score 0.990 and zero severe errors.
-- competition export: PASS; non-overwriting source/results/probe bundle and ZIP with SHA256SUMS generated.
+- reproducibility export: PASS; non-overwriting source/results/probe bundle and ZIP with SHA256SUMS generated. This records local packaging, not competition participation.
 - Docker image build: NOT_RUN_NO_DOCKER_CLI; Docker is not installed on this host.
 
 ## Truth labels

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+type: software
+title: "NOVA ResearchOS"
+authors:
+  - family-names: Xia
+    given-names: Weijun
+repository-code: "https://github.com/qingfeng123456-cyber/NOVA_ResearchOS"
+url: "https://github.com/qingfeng123456-cyber/NOVA_ResearchOS"
+license: Apache-2.0
+abstract: "An auditable research-workflow prototype with evidence provenance, dynamic Agent roles, and independently gated policy evolution. Current evaluation uses teaching-synthetic deterministic fixtures."

@@ -1,6 +1,12 @@
 # NOVA ResearchOS · NOVA 科研智舱
 
-NOVA ResearchOS is an evidence-constrained, dynamically assembled, self-evolving multi-agent research system designed around openJiuwen. It supports three reproducible missions:
+NOVA ResearchOS is an **independent personal project by Weijun Xia**, the sole human developer responsible for its architecture, backend, frontend, evaluation pipeline, and accompanying manuscript draft. It was originally prepared with a competition in mind but was **not entered**; no competition participation or award is claimed. “Team” in the technical documentation refers to software Agent roles.
+
+Public repository: [qingfeng123456-cyber/NOVA_ResearchOS](https://github.com/qingfeng123456-cyber/NOVA_ResearchOS). Start with the [project overview and evidence guide](docs/PROJECT_OVERVIEW.md) for the problem, individual contributions, results, and limitations.
+
+The accompanying manuscript is publicly archived as a **Zenodo preprint, `v0.1-draft`, issued 21 September 2026**: [NOVA ResearchOS: Evidence-Risk-Gated Collaboration and Validation-Gated Self-Evolution for Auditable Research Agents](https://doi.org/10.5281/zenodo.22875314). Its title, author, version, date, and Preprint resource type are confirmed by the [official DataCite record](https://api.datacite.org/dois/10.5281/zenodo.22875314). This is a manuscript DOI, not a software-release DOI, arXiv identifier, or evidence of journal acceptance. No journal submission or acceptance is claimed. AI assistance contributed to manuscript drafting, editing, and diagram layout; Weijun Xia remains responsible for its content. Frameworks and research inspirations are credited in [Attribution and Design Provenance](docs/ATTRIBUTION.md).
+
+NOVA is an evidence-constrained, dynamically assembled, multi-agent research **system prototype** with restricted, validation-gated policy evolution, designed around openJiuwen. Its current domain-Agent reasoning uses deterministic fixtures; live-model and public-corpus scientific performance have not been evaluated. It supports three reproducible missions:
 
 - **LitAudit** — claim extraction, direct/contradictory passage evidence, citation-scope audit and Claim–Evidence Graph.
 - **IdeaForge** — prior work, research gap, three falsifiable hypotheses, novelty risk, minimal experiments and independent Reviewer/Auditor challenges.
@@ -50,7 +56,7 @@ Regression checks:
 
 ```powershell
 python -m pytest -q
-node --test tests/frontend/team_state.test.mjs tests/frontend/evidence_galaxy.test.mjs
+node --test tests/frontend/team_state.test.mjs tests/frontend/evidence_galaxy.test.mjs tests/frontend/page_horizontal_scroll.test.mjs
 ```
 
 The integration boundary is validated against `openjiuwen==0.1.18`. Run `python main.py doctor --sdk --team` after installation or upgrades; a different SDK version fails closed until only `nova/jiuwen/` is reviewed and updated.
@@ -90,7 +96,7 @@ python scripts/run_ab_test.py --split test
 # Cold-start and warm end-to-end performance report
 python main.py perf --repeat 3
 
-# Competition bundle; never includes .env, cache or credentials
+# Reproducibility export; never includes .env, cache or credentials
 python main.py export
 ```
 
@@ -108,11 +114,11 @@ at least 60% of cases do not regress
 
 Evolution cannot edit `nova/evaluation/`, `config/evolution.yaml`, test inputs or benchmark answers. Test cases cannot update the team posterior. Rejected and rolled-back versions remain visible.
 
-The latest verified epoch promoted tool policy `v9`, distilled and runtime-loaded a Skill from six independent successes, and rejected team candidate `v10` because it did not improve its immediate parent. The current generated test comparison is **+0.1244 mean paired score, bootstrap 95% CI [0.0578, 0.1995], 7/2/0 win/tie/loss**. These are teaching-synthetic fixture results, not live LLM results.
+The recorded epoch promoted tool policy `v9`, distilled and runtime-loaded a Skill from six successful training traces, and rejected team candidate `v10` because it did not improve its immediate parent. On **nine teaching-synthetic fixture test cases**, the baseline-to-production mean score is **0.8656 → 0.9900**, severe-error count **7 → 0**, with **+0.1244 mean paired score, bootstrap 95% CI [0.0578, 0.1995], 7/2/0 win/tie/loss**. These results validate the fixture workflow, not live LLM research performance. S0/S1/S2 tie, as do S3/S4; the observed gain must not be attributed to dynamic team selection or to every component independently. See the [recorded comparison](runtime/experiments/final_compare/report.md) and [component ablations](runtime/experiments/s0_s4/report.md).
 
-A new research candidate, **evidence-risk-triggered within-mission Reviewer activation**, is implemented and replayable in the web console. It is **not promoted**: the v0 development ablation improved synthetic quality but exceeded the frozen cost gate, while production v9 produced no matching training failure. See [the research innovation and literature review](docs/RESEARCH_INNOVATION.md) for the exact mechanism, original-paper comparisons, negative result and public-data protocol.
+A research candidate, **evidence-risk-triggered within-mission Reviewer activation**, is implemented and replayable in the web console. It is **not promoted**: the v0 study improved the score **0.70 → 1.00 on three teaching-synthetic development cases**, but its abstract cost ratio **1.3205 exceeded 1.25** and the recorded latency ratio also exceeded the 1.35 gate. It was therefore **`REJECT_DEV`**, without proceeding to validation or test. Production v9 produced no matching training failure and remains the recorded production policy. See [the research innovation and literature review](docs/RESEARCH_INNOVATION.md) and [raw study record](runtime/experiments/collaboration_study/epoch_1_v0/study.json).
 
-The local performance harness reports a 3.605 s cold first mission (including the real SDK import path), then 155.024 ms warm mean / 191.184 ms warm p95 across eight end-to-end samples, with score 0.990 and zero severe errors. The service prewarms the SDK and moves missions off the Web event loop, so the competition UI uses the warm path while retaining responsive WebSocket updates.
+The local fixture performance harness records a 3.605 s cold first mission (including the real SDK import path), then 155.024 ms warm mean / 191.184 ms warm p95 across eight end-to-end samples, with score 0.990 and zero severe errors. These timings exclude live LLM inference. The service prewarms the SDK and moves missions off the Web event loop, so the demo UI uses the warm path while retaining responsive WebSocket updates.
 
 ## Runtime artifacts
 
@@ -188,6 +194,7 @@ docs/           architecture, protocol, compatibility, demo and verification sta
 
 ## Documentation
 
+- [Project overview and evidence guide](docs/PROJECT_OVERVIEW.md)
 - `docs/ARCHITECTURE.md`
 - `docs/EXPERIMENT_PROTOCOL.md`
 - `docs/SDK_COMPATIBILITY.md`
@@ -199,8 +206,10 @@ docs/           architecture, protocol, compatibility, demo and verification sta
 
 ## GitHub release and license
 
-The clean publishing copy omits the developer's `.venv`, SQLite database, per-run traces, caches, logs, and old competition export bundles. It keeps source, tests, configuration, front-end visuals, teaching-synthetic demo/benchmark data, policy history, and compact experimental records. Running a demo locally creates fresh run artifacts; no published result depends on copying the developer's private runtime directory.
+The clean publishing copy omits the developer's `.venv`, SQLite database, per-run traces, caches, logs, and old export bundles. It keeps source, tests, configuration, front-end visuals, teaching-synthetic demo/benchmark data, policy history, and compact experimental records. Running a demo locally creates fresh run artifacts; no recorded result depends on copying the developer's private runtime directory.
 
 Original project materials in this repository are licensed under [Apache-2.0](LICENSE). Installed dependencies keep their own licenses; see `THIRD_PARTY_NOTICES.md`. The local fixture results are **not** public-data or live-model validation. Please read `docs/GITHUB_RELEASE.md` before publishing or adding external datasets.
+
+Software citation metadata is available in [CITATION.cff](CITATION.cff). It describes the software; the Zenodo DOI above identifies the manuscript preprint rather than a software release.
 
 NOVA's contribution is the implemented combination of evidence-level research audit, dynamic teams, restricted versioned evolution, independent gates and reproducible evaluation. It does not claim to have invented multi-agent systems, research Agents, knowledge graphs or prompt optimization.

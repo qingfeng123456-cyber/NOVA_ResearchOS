@@ -19,3 +19,4 @@ node_modules/
 htmlcov/
 .DS_Store
 Thumbs.db
+.idea/

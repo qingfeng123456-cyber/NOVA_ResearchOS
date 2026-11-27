@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "nova-researchos"
 version = "0.1.0"
 description = "Evidence-constrained, self-evolving multi-agent research operating system built on openJiuwen"
+authors = [{name = "Weijun Xia"}]
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 dependencies = [

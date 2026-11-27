@@ -54,7 +54,7 @@ def build_parser() -> argparse.ArgumentParser:
     perf = sub.add_parser("perf", help="measure cold-start and warm mission performance")
     perf.add_argument("--repeat", type=int, default=2)
 
-    sub.add_parser("export", help="export a competition bundle")
+    sub.add_parser("export", help="export a reproducibility bundle")
     return parser
 
 

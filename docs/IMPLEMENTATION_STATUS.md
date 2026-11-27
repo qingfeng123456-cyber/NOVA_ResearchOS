@@ -2,6 +2,8 @@
 
 Last updated: 2026-09-20
 
+Public-status note (2026-11-27): this is now an [independent personal open-source project by Weijun Xia](PROJECT_OVERVIEW.md), with a [Zenodo manuscript preprint](https://doi.org/10.5281/zenodo.22875314). It was not entered in a competition. The dated environment and verification checklist below describes the original development environment; `NOT_RUN_NO_REPOSITORY` and specification-preservation notes are historical, not the current public repository's Git status. New publication-preparation checks are recorded separately in [TEST_REPORT.md](TEST_REPORT.md).
+
 PASS means the code exists, runs, is tested, and is connected to its upstream
 and downstream components. NOT_RUN and BLOCKED always include a reason.
 

@@ -1,4 +1,6 @@
-# Competition Demo Script (7 minutes)
+# Project Demonstration Script (7 minutes)
+
+NOVA ResearchOS was independently designed and implemented by Weijun Xia. It was originally prepared with a competition in mind, but was not entered; this is a local project demonstration, not a record of competition participation or an award.
 
 ## Before presenting
 
@@ -13,7 +15,7 @@ Open `http://127.0.0.1:8000`, verify the production badge and keep `runtime/expe
 
 ## 0:00-0:40 - Product statement
 
-“NOVA is not a fixed research-answer pipeline. It is an evidence-constrained AI research team that changes its workflow and team selection only when independent validation says the change is safe.”
+“NOVA is a prototype for auditable research workflows, with passage-level evidence, execution replay, and validation-gated policy updates. Its present evaluation uses deterministic teaching-synthetic fixtures; live-model and public-corpus performance has not been established.”
 
 ## 0:40-2:10 - LitAudit
 
@@ -35,8 +37,8 @@ Click the rejected prompt-only candidate: no score gain, so it cannot publish. C
 
 ## 5:30-6:30 - Frozen comparison
 
-Click Baseline vs Evolved. Current synthetic test result: +0.1244 mean delta, bootstrap 95% CI [0.0578, 0.1995], 7/2/0 wins/ties/losses. Mention that the no-Auditor ablation ties on this deterministic set; NOVA preserves that negative result. The performance report separates 3.605 s cold SDK import from 155 ms warm missions.
+Click Baseline vs Evolved. Recorded synthetic test result: mean score 0.8656 to 0.9900 on nine frozen cases, with 7/2/0 wins/ties/losses. These small templated fixtures do not establish statistical generalization. Mention that several ablations, including no-Auditor and no-dynamic-team, tie on this deterministic set; the observed gain primarily concerns prompt/tool behavior. The performance report separates 3.605 s cold SDK import from 155 ms warm fixture missions, with no live-model request.
 
 ## 6:30-7:00 - openJiuwen truth statement
 
-Show `doctor --sdk --team`. Explain that openJiuwen 0.1.18 signatures, BaseAgent/Runner execution and the Director → Scout → Auditor TeamRuntime P2P probe pass. The research benchmark remains a teaching-synthetic fixture, and model inference is honestly `NOT_RUN_NO_CREDENTIALS`. Studio invokes the same NOVA HTTP contract instead of duplicating research logic.
+Show `doctor --sdk --team`. Explain that the recorded local verification passed openJiuwen 0.1.18 signatures, BaseAgent/Runner execution and the Director → Scout → Auditor TeamRuntime P2P probe. The research benchmark remains a teaching-synthetic fixture; the domain-agent reasoning path does not yet invoke the live-model adapter. Studio-compatible endpoints expose the same NOVA HTTP contract; deployment in an external Studio instance remains untested.
