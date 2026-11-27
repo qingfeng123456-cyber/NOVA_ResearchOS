@@ -1,6 +1,6 @@
 # NOVA ResearchOS: project overview and evidence guide
 
-NOVA ResearchOS is an independent personal project by **Weijun Xia**, its sole human developer. He is responsible for the architecture, backend, frontend, evaluation pipeline, and accompanying manuscript draft. The public source is available at [qingfeng123456-cyber/NOVA_ResearchOS](https://github.com/qingfeng123456-cyber/NOVA_ResearchOS).
+**Weijun Xia is the primary contributor to NOVA ResearchOS.** He led the architecture design, core implementation, backend, frontend, evaluation pipeline, and accompanying manuscript preparation. The public source is available at [qingfeng123456-cyber/NOVA_ResearchOS](https://github.com/qingfeng123456-cyber/NOVA_ResearchOS).
 
 The project was originally prepared with a competition in mind but was **not entered**. No competition participation or award is claimed. The manuscript is publicly archived as a **Zenodo preprint**:
 
@@ -18,7 +18,7 @@ Research assistance involves more than generating an answer: a reader needs to l
 
 The current domain-Agent reasoning is deterministic and fixture-based. The project does not establish autonomous scientific discovery or real-model performance.
 
-## Individual implementation contributions
+## Primary implementation contributions
 
 | Area | Implemented behavior | Source to inspect |
 | --- | --- | --- |

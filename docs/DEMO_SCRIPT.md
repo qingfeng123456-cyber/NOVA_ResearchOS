@@ -1,6 +1,6 @@
 # Project Demonstration Script (7 minutes)
 
-NOVA ResearchOS was independently designed and implemented by Weijun Xia. It was originally prepared with a competition in mind, but was not entered; this is a local project demonstration, not a record of competition participation or an award.
+Weijun Xia is the primary contributor to NOVA ResearchOS and led its design, core implementation, and evaluation. It was originally prepared with a competition in mind, but was not entered; this is a local project demonstration, not a record of competition participation or an award.
 
 ## Before presenting
 

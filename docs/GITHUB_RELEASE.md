@@ -2,7 +2,7 @@
 
 ## Current public status (updated 2026-11-27)
 
-This is an independent personal project designed and implemented by **Weijun Xia**, including architecture, backend, frontend, evaluation, and manuscript preparation. It was originally prepared with a competition in mind but was not entered. No competition participation or award is claimed.
+**Weijun Xia is the primary contributor to this project**, leading architecture, core implementation, backend, frontend, evaluation, and manuscript preparation. It was originally prepared with a competition in mind but was not entered. No competition participation or award is claimed.
 
 - Public source: [NOVA ResearchOS on GitHub](https://github.com/qingfeng123456-cyber/NOVA_ResearchOS), Apache-2.0.
 - Public manuscript: [Zenodo preprint, v0.1-draft](https://doi.org/10.5281/zenodo.22875314), issued 2026-09-21, CC BY 4.0. The [DataCite registration](https://api.datacite.org/dois/10.5281/zenodo.22875314) confirms the title, author, date, and preprint type. This is not a journal acceptance or a software DOI.

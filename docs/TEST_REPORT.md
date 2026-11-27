@@ -4,7 +4,7 @@ Date: 2026-09-20. Verified interpreter: project-local Python 3.11.15.
 
 ## Public-materials update verification (2026-11-27)
 
-Scope: individual authorship, project/competition status, public preprint links, software citation metadata, and generic reproducibility-export naming. No research algorithm or recorded benchmark score was changed.
+Scope: contribution attribution, project/competition status, public preprint links, software citation metadata, and generic reproducibility-export naming. Contribution wording now identifies Weijun Xia as the primary contributor. No research algorithm or recorded benchmark score was changed.
 
 - Python regression suite: **40 passed**, four existing third-party deprecation warnings, 24.01 s. The first attempt encountered permissions errors in Windows' default pytest temporary directory; the complete rerun passed using a fresh directory under ignored `runtime/cache/` via `--basetemp`.
 - Frontend checks: **6 passed** across `team_state.test.mjs`, `evidence_galaxy.test.mjs`, and `page_horizontal_scroll.test.mjs` (five plus one tests in two invocations).
